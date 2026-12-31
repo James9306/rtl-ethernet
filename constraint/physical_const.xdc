@@ -1,3 +1,7 @@
+# Pin constraint for sys_clk
+set_property PACKAGE_PIN Y18 [get_ports i_sys_clk]
+set_property IOSTANDARD LVCMOS33 [get_ports i_sys_clk]
+
 # Pin constraint for RTL8211CG Ethernet PHY
 set_property PACKAGE_PIN W19 [get_ports i_rgmii_rxc]
 set_property IOSTANDARD LVCMOS33 [get_ports i_rgmii_rxc]
@@ -16,3 +20,6 @@ set_property IOSTANDARD LVCMOS33 [get_ports {i_rgmii_rxd[3]}]
 
 set_property PACKAGE_PIN AB18 [get_ports i_rgmii_rxctl]
 set_property IOSTANDARD LVCMOS33 [get_ports i_rgmii_rxctl]
+
+# Temporary: only needed while rgmii_rx is the top level. Remove once o_rx_* connects to the MAC.
+set_property IOSTANDARD LVCMOS33 [get_ports o_rx_*]
