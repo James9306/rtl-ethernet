@@ -1,3 +1,6 @@
+# Timing constraint for system clock
+create_clock -name sys_clk -period 20.000 [get_ports i_sys_clk]
+
 # Timing constraints for RTL8211CG Ethernet PHY
 create_clock -name rgmii_rx_clk -period 8.000 [get_ports i_rgmii_rxc]
 

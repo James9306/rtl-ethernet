@@ -2,6 +2,9 @@
 set_property PACKAGE_PIN Y18 [get_ports i_sys_clk]
 set_property IOSTANDARD LVCMOS33 [get_ports i_sys_clk]
 
+set_property PACKAGE_PIN F15 [get_ports i_rst_n]
+set_property IOSTANDARD LVCMOS33 [get_ports i_rst_n]
+
 # Pin constraint for RTL8211CG Ethernet PHY
 set_property PACKAGE_PIN W19 [get_ports i_rgmii_rxc]
 set_property IOSTANDARD LVCMOS33 [get_ports i_rgmii_rxc]
